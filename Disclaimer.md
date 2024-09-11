@@ -1,0 +1,1 @@
+This Github Repository is made by 5 students that just got introduced to Github and coding.
